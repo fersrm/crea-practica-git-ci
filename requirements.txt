@@ -1,0 +1,7 @@
+asgiref==3.13.0
+Django==5.2.20
+numpy==2.5.4
+opencv-python-headless==5.0.0.93
+pillow==13.0.0
+sqlparse==0.6.1
+tzdata==2026.6
